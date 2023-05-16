@@ -1,0 +1,1 @@
+Christel, S. _et al_. (2018) ‘Multi-omics reveals the lifestyle of the acidophilic, mineral-oxidizing model species Leptospirillum ferriphilum, _Applied and Environmental Microbiology_, 84(3). doi:10.1128/aem.02091-17. 
