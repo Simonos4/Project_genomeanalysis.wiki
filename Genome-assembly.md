@@ -96,6 +96,6 @@ Prokka outputs multiple files such as:
 - .tsv contaning all features tab separeted 
 and many more. 
 
-The outputs from prokka will later on be used in DESeq2 for in the [differential expression] section. 
+The outputs from prokka will later on be used in DESeq2 for in the [differential expression](https://github.com/Simonos4/Project_genomeanalysis/wiki/Differential-expression-analysis) section. 
 
 # Synteny comparison - _blastn_
