@@ -77,6 +77,9 @@ Once again, we see that our alignment is really good. GC-content follows the ref
 
 # Annotation - _Prokka_
 
+Prokka annotates assembeled prokaryotic genomes. It automates the genome annotation process with the use of multiple annotation tools and databases. Prokka is used to do gene prediction or any functional prediction.  
+
+Below is the code for prokka. 
 ~~~
 prokka --outdir $OUTPUT --addgenes --genus Leptospirillum --species ferriphilum --gram neg --usegenus \
        --prefix Leptospirillum $INPUT
@@ -87,5 +90,12 @@ prokka --outdir $OUTPUT --addgenes --genus Leptospirillum --species ferriphilum 
 - `--usegenus` makes sure that prokka uses a genus-specific database, which then of course requires you to add `--genus`
 - Finally we set a `--prefix`, simmilar to `-p` in canu, and tell prokka which files to use as out final word in the command.
 
+Prokka outputs multiple files such as: 
+- .gff containing sequences and annotations
+- .faa containing protein FASTA files of the translated coding sequences. 
+- .tsv contaning all features tab separeted 
+and many more. 
+
+The outputs from prokka will later on be used in DESeq2 for in the [differential expression] section. 
 
 # Synteny comparison - _blastn_
