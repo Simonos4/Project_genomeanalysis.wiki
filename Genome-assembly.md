@@ -22,8 +22,7 @@ With the basic parameters:
 - `maxThreads` sets the maximum threads allowed to be used by the machine.
 - On the last line, `pacbio` is specified to inform Canu that the input files are created by PacBio.
 
-
-
+![readlengths-cor](https://github.com/Simonos4/Genomeanalysis/assets/92506109/8c17d635-0537-4745-84e5-73cc6a2d81ba)
 # Assembly evaluation - _QUAST_
 
 
